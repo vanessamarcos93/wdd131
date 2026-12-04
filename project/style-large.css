@@ -1,0 +1,292 @@
+
+/* =========================================================
+   SPA CONSULTORÍA INTEGRAL
+   LARGE VIEW
+   ========================================================= */
+
+@media screen and (min-width: 801px) {
+
+    /* ---------- GENERAL SECTIONS ---------- */
+
+    :root {
+        --section-padding: 80px 20px;
+    }
+
+    .section-heading {
+        margin-bottom: 50px;
+    }
+
+    .section-heading .eyebrow {
+        font-size: 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 42px;
+    }
+
+    .section-heading p {
+        font-size: 18px;
+    }
+
+    .section-title {
+        margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+        font-size: 36px;
+    }
+
+
+    /* ---------- HEADER ---------- */
+
+    .nav-container {
+        max-width: 1400px;
+        min-height: 78px;
+        margin: 0 auto;
+        padding: 10px 20px;
+
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 25px;
+    }
+
+    .brand {
+        gap: 10px;
+        flex-shrink: 0;
+    }
+
+    .brand-logo {
+        width: 70px;
+    }
+
+    .brand-name {
+        font-size: 17px;
+    }
+
+    .main-nav {
+        width: auto;
+        justify-content: flex-end;
+        flex-wrap: nowrap;
+        gap: 25px;
+        margin-left: auto;
+    }
+
+    .main-nav a {
+        font-size: 15px;
+    }
+
+    .nav-cta {
+        padding: 11px 18px;
+    }
+
+
+    /* ---------- HERO ---------- */
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero-content {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 80px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(38px, 5vw, 62px);
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .btn {
+        width: auto;
+    }
+
+
+    /* ---------- SERVICES ---------- */
+
+    .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        margin-left: 60px;
+        margin-right: 60px;
+    }
+
+    .service-card {
+        padding: 35px 28px;
+    }
+
+    .service-card h3 {
+        font-size: 20px;
+    }
+
+
+    /* ---------- ABOUT US ---------- */
+
+    .about-intro h1 {
+        font-size: 42px;
+    }
+
+    .about-intro p {
+        max-width: 850px;
+        margin: 0 auto;
+        font-size: 18px;
+    }
+
+    .mission-vision-grid {
+        max-width: 1180px;
+        margin: 0 auto;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .mission-card,
+    .vision-card {
+        padding: 35px;
+    }
+
+    .mission-card h2,
+    .vision-card h2 {
+        font-size: 26px;
+    }
+
+    .about-approach h2 {
+        font-size: 36px;
+    }
+
+    .about-approach p {
+        max-width: 850px;
+        margin: 0 auto;
+        font-size: 18px;
+    }
+
+
+    /* ---------- MANAGEMENT VIDEO ---------- */
+
+    .management-container {
+        max-width: 1180px;
+        margin: 0 auto;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .management-video {
+        max-width: 450px;
+        width: 100%;
+    }
+
+    .management-content {
+        padding: 20px 0;
+    }
+
+    .management-content .eyebrow {
+        font-size: 20px;
+    }
+
+    .management-content h2 {
+        font-size: 42px;
+        margin-bottom: 25px;
+    }
+
+    .management-content p {
+        font-size: 18px;
+    }
+
+
+    /* ---------- OUR CLIENTS ---------- */
+
+    .clients-grid {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 25px;
+        margin-left: 60px;
+        margin-right: 60px;
+    }
+
+    .clients-grid img {
+        height: 100px;
+        padding: 15px;
+    }
+
+
+    /* ---------- GALLERY ---------- */
+
+    .gallery-section {
+        padding: 60px 20px;
+    }
+
+    .gallery-section h2 {
+        font-size: 32px;
+        margin-bottom: 35px;
+    }
+
+    .gallery-grid {
+        max-width: 1100px;
+        margin: 30px auto 0;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .gallery-grid img {
+        height: 220px;
+    }
+
+
+    /* ---------- CONTACT ---------- */
+
+    .contact-container {
+        max-width: 1180px;
+        margin: 0 auto;
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 50px;
+    }
+
+    .contact-info {
+        text-align: left;
+    }
+
+    .contact-info h2 {
+        font-size: 42px;
+    }
+
+    .contact-details {
+        max-width: none;
+        margin: 0;
+    }
+
+    .quote-form {
+        padding: 35px;
+    }
+
+
+    
+    /* FOOTER */
+
+    .footer-container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .site-footer p {
+        text-align: right;
+    }
+
+
+    /* ---------- HAMBURGER MENU ---------- */
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .main-nav {
+        display: flex;
+        flex-direction: row;
+    }
+
+}

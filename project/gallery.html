@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore photos of SPA Consultoría Integral's training activities, occupational monitoring, and other professional services.">
+    <meta name="author" content="SPA Consultoría Integral">
+
+    <title>Gallery | SPA Consultoría Integral</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style-large.css">
+    <script src="scripts/spaconsig.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="nav-container">
+
+            <a href="index.html" class="brand">
+                <img src="images/logo.jpg" alt="SPA Consultoría Integral" class="brand-logo">
+                <span class="brand-name">SPA CONSULTORÍA INTEGRAL</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" type="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="index.html#services">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="index.html#clients">Our Clients</a>
+                <a href="index.html#contact">Contact</a>
+                <a href="index.html#contact" class="nav-cta">Request a Quote</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- GALLERY FILTER -->
+        <section class="gallery-filter-section">
+
+            <div class="section-heading">
+                <h2>Explore Our Activities</h2>
+                <p>Select a category to explore our work.</p>
+            </div>
+
+            <div class="gallery-filters">
+                <button type="button" class="filter-button active" data-filter="all">
+                    All Activities
+                </button>
+
+                <button type="button" class="filter-button" data-filter="training">
+                    Training Activities
+                </button>
+
+                <button type="button" class="filter-button" data-filter="monitoring">
+                    Occupational Monitoring
+                </button>
+
+                <button type="button" class="filter-button" data-filter="other">
+                    Other Activities
+                </button>
+            </div>
+
+                 <div id="all-gallery" class="gallery-grid"></div>
+
+                 <p id="gallery-counter" aria-live="polite"></p>
+
+                
+
+        </section>
+
+             <!-- TRAINING GALLERY -->
+        <section class="gallery-section" data-category="training">
+
+            <div class="section-heading gallery-heading">
+                <h2>Training Activities</h2>
+
+                <p>
+                    Developing knowledge and skills through
+                    occupational health and safety training.
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+
+                <img src="images/gallery/training-1.webp" alt="1. Trench and excavation safety" loading="lazy">
+                <img src="images/gallery/training-2.webp" alt="2. Trench and excavation safety" loading="lazy">
+                <img src="images/gallery/training-3.webp" alt="3. Trench and excavation safety" loading="lazy">
+                <img src="images/gallery/training-4.webp" alt="4. Trench and excavation safety" loading="lazy">
+                <img src="images/gallery/training-5.webp" alt="5. Trench and excavation safety" loading="lazy">
+                <img src="images/gallery/training-6.webp" alt="6. Training on the IPERC Matrix" loading="lazy">
+                <img src="images/gallery/training-7.webp" alt="7. Training on the IPERC Matrix" loading="lazy">
+                <img src="images/gallery/training-8.webp" alt="8. Training on the IPERC Matrix" loading="lazy">
+                <img src="images/gallery/training-9.webp" alt="9. Training on the IPERC Matrix" loading="lazy">
+                <img src="images/gallery/training-10.webp" alt="10. Training on the IPERC Matrix" loading="lazy">
+                <img src="images/gallery/training-11.webp" alt="11. Training on the IPERC Matrix" loading="lazy">
+                <img src="images/gallery/training-12.webp" alt="12. Training on the IPERC Matrix" loading="lazy">
+                <img src="images/gallery/training-13.webp" alt="13. Training on the IPERC Matrix" loading="lazy">
+
+            </div>
+
+        </section>
+
+        <!-- OCCUPATIONAL MONITORING GALLERY -->
+        <section class="gallery-section" data-category="monitoring">
+
+            <div class="section-heading gallery-heading">
+                <h2>Occupational Monitoring</h2>
+
+                <p>
+                    Activities focused on monitoring workplace
+                    conditions and supporting employee well-being.
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+
+                <img src="images/gallery/monitoring-1.webp" alt="1. Ergonomics monitoring" loading="lazy">
+                <img src="images/gallery/monitoring-2.webp" alt="2. Ergonomics monitoring" loading="lazy">
+                <img src="images/gallery/monitoring-3.webp" alt="3. Biological monitoring" loading="lazy">
+                <img src="images/gallery/monitoring-4.webp" alt="4. Occupational monitoring" loading="lazy">
+                <img src="images/gallery/monitoring-5.webp" alt="5. Occupational monitoring" loading="lazy">
+                <img src="images/gallery/monitoring-6.webp" alt="6. Dust and particulate monitoring" loading="lazy">
+                <img src="images/gallery/monitoring-7.webp" alt="7. Dust and particulate monitoring" loading="lazy">
+
+            </div>
+
+        </section>
+
+        <!-- OTHER ACTIVITIES GALLERY -->
+        <section class="gallery-section" data-category="other">
+
+            <div class="section-heading gallery-heading">
+                <h2>Other Activities</h2>
+
+                <p>
+                    More experiences and activities from our
+                    occupational health and safety services.
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+
+                <img src="images/gallery/other-1.webp" alt="1. Stress management and emotional well-being" loading="lazy">
+                <img src="images/gallery/other-2.webp" alt="2. Stress management and emotional well-being" loading="lazy">
+                <img src="images/gallery/other-3.webp" alt="3. Brigade training" loading="lazy">
+                <img src="images/gallery/other-4.webp" alt="4. Brigade training" loading="lazy">
+                <img src="images/gallery/other-5.webp" alt="5. Brigade training" loading="lazy">
+                <img src="images/gallery/other-6.webp" alt="6. Earthquake drill" loading="lazy">
+
+            </div>
+
+        </section>
+
+        <!-- IMAGE VIEWER -->
+            <div id="image-viewer" class="image-viewer">
+
+                <button id="close-viewer" class="close-viewer" aria-label="Close image viewer">
+                    &times;
+                </button>
+
+                <button id="previous-image" class="viewer-button" aria-label="Previous image">
+                    &#10094;
+                </button>
+
+                <img id="viewer-image" src="" alt="">
+
+                <button id="next-image" class="viewer-button" aria-label="Next image">
+                    &#10095;
+                </button>
+
+                <p id="image-description"></p>
+
+            </div>
+
+    </main>
+
+  
+     <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="social-links">
+                <a href="https://www.facebook.com/spaconsig" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+                <a href="https://www.instagram.com/spaconsig" target="_blank" rel="noopener noreferrer" aria-label="Instagram">◎</a>
+                <a href="https://www.linkedin.com/company/spa-consultoria-integral/posts/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+                <a href="https://www.tiktok.com/@spaconsultores.sst" target="_blank" rel="noopener noreferrer" aria-label="TikTok">♪</a>
+            </div>
+
+            <p>
+                © <span id="currentyear"></span>
+                SPA Consultoría Integral. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
